@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
